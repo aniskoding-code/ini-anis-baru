@@ -11,17 +11,13 @@ export default function HeroSection() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
           >
-            {/* Bingkai foto profil lingkaran */}
+            {/* Tempat lingkaran foto profil */}
             <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden mx-auto mb-6 border-4 border-primary/20 shadow-lg bg-muted flex items-center justify-center">
-              <img 
-                src="/profile.png" // 👈 Sudah disesuaikan dengan file profile.png di folder public kamu
-                alt="Foto Profil" 
-                className="w-full h-full object-cover"
-                onError={(e) => {
-                  // Pengaman otomatis jika browser masih menyimpan cache error lama
-                  e.currentTarget.src = "https://api.dicebear.com/7.x/bottts/svg?seed=Falyas";
-                }}
-              />
+             <img 
+               src="/foto-profil.png" 
+               alt="Foto Profil Falyas"
+               className="w-full h-full object-cover"
+            />
             </div>
 
             <motion.span

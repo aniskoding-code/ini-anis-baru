@@ -19,24 +19,24 @@ const projects = [
     demoUrl: "#"
   },
   {
-    title: "AI Content Generator",
-    description: "Aplikasi kecerdasan buatan untuk membantu pembuatan konten teks dan gambar secara otomatis berbasis API AI.",
+    title: "susu sgm",
+    description: "Susu untuk tumbuh kembang anak bel sekarang.",
     image: "/produk2.webp", 
     tags: ["Next.js", "OpenAI API", "TailwindCSS"],
     codeUrl: "#",
     demoUrl: "#"
   },
   {
-    title: "Video Editing Tutorial Site",
-    description: "Platform kurasi video tutorial dan tempat berbagi aset editor video bagi para pemula.",
+    title: "beatadin",
+    description: "betadien bagus untuk membersihkan bekas luka.",
     image: "/produk6.jpg", 
     tags: ["React", "Firebase", "Vimeo API"],
     codeUrl: "#",
     demoUrl: "#"
   },
   {
-    title: "Coding Tips & Tricks",
-    description: "Blog teknologi minimalis tempat membagikan potongan kode koding harian dan tips performa web.",
+    title: "kripik",
+    description: "belilah keripik rumahan buatan mamah inun.",
     image: "/produk-4.jpg", 
     tags: ["Gatsby", "GraphQL", "MDX"],
     codeUrl: "#",
